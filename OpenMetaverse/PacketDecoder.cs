@@ -1102,7 +1102,7 @@ namespace OpenMetaverse.Packets
 
         private static string DecodeObjectUpdateFlags(string fieldName, object fieldData)
         {
-            return String.Format("{0,30}: {1,-10} {2,-29} [PrimFlags]",
+            return String.Format("{0,30}: {1,-10} {2,-39} [PrimFlags]",
                 fieldName,
                 fieldData,
                 "(" + (PrimFlags)(uint)fieldData + ")");

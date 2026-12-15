@@ -431,7 +431,7 @@ namespace OpenMetaverse.Imaging
         public static System.Drawing.Bitmap LoadTGA(System.IO.Stream source)
         {
             byte[] buffer = new byte[source.Length];
-            source.Read(buffer, 0, buffer.Length);
+            source.ReadExactly(buffer);
 
             using (MemoryStream ms = new MemoryStream(buffer))
             using (System.IO.BinaryReader br = new BinaryReader(ms))
@@ -521,7 +521,7 @@ namespace OpenMetaverse.Imaging
         public static unsafe ManagedImage LoadTGAImage(System.IO.Stream source, bool mask)
         {
             byte[] buffer = new byte[source.Length];
-            source.Read(buffer, 0, buffer.Length);
+            source.ReadExactly(buffer);
 
             using(MemoryStream ms = new System.IO.MemoryStream(buffer))
             using (BinaryReader br = new BinaryReader(ms))

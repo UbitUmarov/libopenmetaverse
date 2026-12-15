@@ -110,7 +110,6 @@ namespace OpenMetaverse
         DenyAgeUnverified = 1 << 30,
         /// <summary>Deny scripted agents (avatars that a program controls) from entering the region.</summary>
         DenyBots = 1UL << 31
-
     }
 
     /// <summary>

@@ -353,6 +353,7 @@ namespace OpenMetaverse
         /// <param name="filename">Name of the cache file to save to</param>
         public void SaveToDisk(string filename)
         {
+            /*
 	        try
 	        {
                 using (Stream stream = File.Open(filename, FileMode.Create))
@@ -372,6 +373,7 @@ namespace OpenMetaverse
             {
                 Logger.Log("Error saving inventory cache to disk :"+e.Message,Helpers.LogLevel.Error);
             }
+            */
         }
 
         /// <summary>
@@ -381,6 +383,7 @@ namespace OpenMetaverse
         /// <returns>The number of inventory items sucessfully reconstructed into the inventory node tree</returns>
         public int RestoreFromDisk(string filename)
         {
+            /*
             List<InventoryNode> nodes = new List<InventoryNode>();
             int item_count = 0;
 
@@ -492,6 +495,8 @@ namespace OpenMetaverse
 
             Logger.Log("Reassembled " + item_count.ToString() + " items from inventory cache file", Helpers.LogLevel.Info);
             return item_count;
+            */
+            return 0;
         }
 
         #region Operators
