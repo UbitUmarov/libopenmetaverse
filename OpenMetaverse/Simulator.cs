@@ -107,7 +107,9 @@ namespace OpenMetaverse
         /// <summary>Removes the ability from parcel owners to set their parcels to show in search.</summary>
         BlockParcelSearch = 1 << 29,
         /// <summary>Deny agents who have not been age verified from entering the region.</summary>
-        DenyAgeUnverified = 1 << 30
+        DenyAgeUnverified = 1 << 30,
+        /// <summary>Deny scripted agents (avatars that a program controls) from entering the region.</summary>
+        DenyBots = 1UL << 31
 
     }
 
